@@ -1,0 +1,208 @@
+@font-face {
+  font-family: "QuadrantTextMono-Regular";
+  src: url("../assets/fonts/QuadrantTextMono-Regular.woff") format("woff");
+  font-weight:1000;
+  font-style: normal;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* LAYOUT */
+body {
+  background: rgb(9, 62, 23);
+  color: white;
+  font-family: "QuadrantTextMono-Regular", serif;
+  font-weight: initial;
+  
+}
+
+header {
+  position: fixed;
+  font-family: "QuadrantTextMono-Regular", serif;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  z-index: 10;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITLE */
+.main-title {
+  text-align: center;
+  font-size: 12vw;
+  letter-spacing: 0.em;
+}
+
+.top {
+  display: block;
+  font-size: 5vw;
+  margin-bottom: 1rem;
+}
+
+.bottom {
+  display: block;
+  font-size: 5vw;
+  margin-top: 1rem;
+}
+
+.bottom img {
+  height: 2.5em;
+  vertical-align: middle;
+}
+
+/* GREEN INTERACTION */
+.green-container {
+  position: relative;
+  display: inline-block;
+}
+
+.green-base {
+  display: inline-flex;
+  gap: 0.6em;
+  transition: opacity 0.4s ease;
+}
+
+.green-base span {
+  cursor: pointer;
+}
+
+.green-base a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.green-base a:hover {
+  opacity: 0.7;
+}
+
+.green-overlay {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%) translateY(10px);
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity 0.45s cubic-bezier(.4,0,.2,1),
+              transform 0.45s cubic-bezier(.4,0,.2,1);
+  pointer-events: none;
+}
+
+/* -------------------------------- */
+/* GRASSLANDS PAGE */
+/* -------------------------------- */
+
+.grasslands-page {
+  background: #E9F0E6; /* soft pastel green */
+  color: #2E2E2E;
+}
+
+/* Header */
+
+.sub-header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  font-size: 0.9rem;
+  z-index: 10;
+}
+
+.sub-header a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Footer */
+
+.sub-footer {
+  padding: 40px 20px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Page fade-in */
+
+.page-wrapper {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Hero */
+
+.page-hero {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-family: "QuadrantTextMono-Regular", serif;
+  font-size: 4vw;
+  letter-spacing: 0.1em;
+}
+
+/* Content */
+
+.page-content {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 120px;
+}
+
+.content-inner {
+  max-width: 720px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+}
+
+/* List styling */
+
+.grassland-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 3rem;
+}
+
+.grassland-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
